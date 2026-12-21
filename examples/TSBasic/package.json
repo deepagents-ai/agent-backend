@@ -7,13 +7,13 @@
   },
   "dependencies": {
     "agent-backend": "workspace:*",
-    "@ai-sdk/mcp": "^2.0.77",
+    "@ai-sdk/mcp": "^2.0.119",
     "@openrouter/ai-sdk-provider": "latest",
     "ai": "latest"
   },
   "devDependencies": {
     "@types/node": "^20.17.10",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3"
   }
 }
